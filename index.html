@@ -3,136 +3,198 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Muziktalgia · Feel the nostalgia. Feed your curiosity.</title>
-<meta name="description" content="Muziktalgia is a premium music education program for retirees: a weekly routine to listen, learn, share and grow, live every Monday with Dr. Paul.">
-<link rel="icon" href="icon.svg" type="image/svg+xml">
+<title>Muziktalgia · A premium music community for music lovers 55+</title>
+<meta name="description" content="Muziktalgia is a premium community for music lovers 55+: live music lectures and socials with Dr. Paul Merkley every week, and new music to explore every month.">
+<link rel="icon" href="images/favicon.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-  :root { --ink:#0D161B; --ink2:#1C2A31; --gold:#FBB90B; --soft:#C9D4DA; --paper:#F7F3EA; --muted:#43535B; }
+  :root { --ink:#111111; --ink2:#F5F5F5; --gold:#FAA41A; --soft:#444444; --paper:#FFFFFF; --muted:#555555; --line:#E8E8E8; }
   * { box-sizing:border-box; }
   html { font-size:19px; }
   body { margin:0; font-family:Inter,system-ui,sans-serif; color:var(--ink); background:var(--paper); line-height:1.6; }
   a { color:inherit; }
   .wrap { max-width:980px; margin:0 auto; padding:0 24px; }
-  header { background:var(--ink); color:#fff; }
+  header { background:#fff; color:var(--ink); }
   nav { display:flex; align-items:center; gap:12px; padding:22px 0; }
   nav img { width:44px; height:44px; }
-  nav strong { font-family:Fraunces,Georgia,serif; font-size:1.35rem; }
+  nav strong { font-family:Inter,system-ui,sans-serif; font-size:1.35rem; }
   .hero { padding:48px 0 80px; }
   .eyebrow { display:inline-block; background:var(--gold); color:var(--ink); font-weight:600; font-size:.8rem; padding:4px 12px; border-radius:99px; letter-spacing:.03em; }
-  h1 { font-family:Fraunces,Georgia,serif; font-weight:800; font-size:clamp(2.2rem,6vw,3.6rem); line-height:1.08; margin:18px 0; max-width:16ch; }
-  h1 em, h2 em { color:var(--gold); font-style:normal; }
+  h1 { font-family:Inter,system-ui,sans-serif; font-weight:800; letter-spacing:-.02em; font-size:clamp(2.2rem,6vw,3.6rem); line-height:1.08; margin:18px 0; max-width:16ch; }
+  h1 em, h2 em { color:var(--ink); font-style:normal; }
   .lead { color:var(--soft); font-size:1.15rem; max-width:46ch; margin:0 0 14px; }
   .small { font-size:.95rem; }
   .btns { display:flex; flex-wrap:wrap; gap:12px; margin-top:28px; }
   .btn { display:inline-block; text-decoration:none; font-weight:600; padding:14px 24px; border-radius:12px; font-size:1rem; }
   .btn.gold { background:var(--gold); color:var(--ink); }
-  .btn.line { border:2px solid #3A4C55; color:#fff; }
+  .btn.line { border:2px solid var(--ink); color:var(--ink); }
   .btn:focus-visible { outline:3px solid var(--gold); outline-offset:3px; }
   section { padding:64px 0; }
   section.tight { padding-top:0; }
-  section.dark { background:var(--ink); color:#fff; }
-  section.dark p { color:var(--soft); }
-  h2 { font-family:Fraunces,Georgia,serif; font-size:clamp(1.6rem,3.5vw,2.1rem); line-height:1.2; margin:0 0 12px; }
-  h3 { font-family:Fraunces,Georgia,serif; font-size:1.2rem; margin:8px 0 6px; }
+  section.dark { background:#fff; color:var(--ink); }
+  section.dark p { color:var(--muted); }
+  h2 { font-family:Inter,system-ui,sans-serif; font-size:clamp(1.6rem,3.5vw,2.1rem); line-height:1.2; margin:0 0 12px; }
+  h3 { font-family:Inter,system-ui,sans-serif; font-size:1.2rem; margin:8px 0 6px; }
   .intro { max-width:52ch; color:var(--muted); }
   .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:18px; margin-top:28px; }
-  .card { background:#fff; border-radius:18px; padding:24px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:18px; padding:24px; }
   .card .ico { font-size:1.6rem; }
   .card p { margin:0; color:var(--muted); }
-  .dark .card { background:var(--ink2); }
-  .dark .card p { color:var(--soft); }
-  .dark .card .when { color:var(--gold); font-weight:600; font-size:.85rem; letter-spacing:.04em; text-transform:uppercase; }
-  .pill { display:inline-block; margin-top:20px; background:#fff; border-radius:99px; padding:8px 18px; font-weight:500; }
-  table { width:100%; border-collapse:collapse; margin-top:24px; background:#fff; border-radius:18px; overflow:hidden; }
+  .dark .card { background:#fff; }
+  .dark .card p { color:var(--muted); }
+  .dark .card .when { color:var(--ink); font-weight:600; font-size:.85rem; letter-spacing:.04em; text-transform:uppercase; }
+  .pill { display:inline-block; margin-top:20px; background:var(--ink2); border-radius:99px; padding:8px 18px; font-weight:500; }
+  table { width:100%; border-collapse:collapse; margin-top:24px; background:#fff; border:1px solid var(--line); border-radius:18px; overflow:hidden; }
   th, td { text-align:left; padding:16px 20px; vertical-align:top; }
-  th { background:var(--ink2); color:#fff; font-weight:600; font-size:.9rem; }
-  tr + tr td { border-top:1px solid #E6E0D3; }
+  th { background:var(--ink2); color:var(--ink); font-weight:600; font-size:.9rem; }
+  tr + tr td { border-top:1px solid var(--line); }
   td:first-child { font-weight:600; white-space:nowrap; }
   td:nth-child(2) { color:var(--muted); }
   @media (max-width:640px){
     table, tbody, tr, td { display:block; } thead { display:none; }
     tr { padding:14px 18px; } td { padding:2px 0; white-space:normal !important; }
-    td:first-child { font-family:Fraunces,Georgia,serif; font-size:1.1rem; }
+    td:first-child { font-family:Inter,system-ui,sans-serif; font-size:1.1rem; }
   }
   .levels { display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin-top:24px; }
   .levels span.lv { background:var(--gold); color:var(--ink); border-radius:99px; padding:8px 18px; font-weight:600; }
   .levels span.arrow { color:var(--muted); }
   ul.why { list-style:none; padding:0; margin:24px 0 0; display:grid; gap:14px; }
-  ul.why li { background:#fff; border-left:5px solid var(--gold); border-radius:12px; padding:16px 20px; }
-  .notice { background:var(--ink2); color:#fff; border-radius:20px; padding:32px; }
-  .notice p { color:var(--soft); margin:0 0 18px; }
+  ul.why li { background:#fff; border:1px solid var(--line); border-left:5px solid var(--gold); border-radius:12px; padding:16px 20px; }
   .family { display:flex; flex-wrap:wrap; gap:10px; margin-top:16px; }
   .family span { background:#fff; border-radius:99px; padding:8px 16px; font-weight:500; font-size:.9rem; }
-  footer { background:var(--ink); color:var(--soft); padding:32px 0; font-size:.9rem; }
-  footer a { color:#fff; }
+  footer { background:#fff; color:var(--muted); border-top:1px solid var(--line); padding:32px 0; font-size:.9rem; }
+  footer a { color:var(--ink); }
+
+  .photo { display:block; width:100%; height:auto; border-radius:20px; margin-top:36px; aspect-ratio:3/2; object-fit:cover; }
+  nav.brand { flex-direction:column; align-items:flex-start; gap:10px; padding:26px 0 8px; }
+  nav.brand img { width:auto; height:96px; border-radius:12px; }
+  nav.brand span { color:var(--ink); font-weight:600; font-size:1rem; }
+  .hero-grid { display:grid; grid-template-columns:1.1fr 1fr; gap:40px; align-items:center; }
+  .hero-grid .photo { margin-top:0; aspect-ratio:4/5; }
+  @media (max-width:800px){ .hero-grid { grid-template-columns:1fr; } .hero-grid .photo { aspect-ratio:3/2; } }
+  .split { display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:center; }
+  .split .photo { margin-top:0; aspect-ratio:4/5; }
+  @media (max-width:800px){ .split { grid-template-columns:1fr; } .split .photo { aspect-ratio:3/2; } }
+  .incl { display:grid; gap:18px; margin-top:28px; }
+  .incl .card h3 { margin-top:0; }
+  .incl .meta { display:inline-block; background:var(--ink2); color:var(--ink); border-radius:99px; padding:2px 12px; font-size:.85rem; font-weight:600; margin-left:6px; vertical-align:middle; }
+  .acts { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px; margin-top:16px; }
+  @media (max-width:900px){ .acts { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+  .act { background:var(--ink2); border-radius:16px; overflow:hidden; }
+  .act img { display:block; width:100%; aspect-ratio:4/3; object-fit:cover; }
+  .act div { padding:14px 16px; }
+  .act strong { display:block; font-family:Inter,system-ui,sans-serif; font-size:1.05rem; }
+  .act span { color:var(--muted); font-size:.92rem; }
+  .act.noimg img { display:none; }
+  .months { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; margin-top:20px; }
+  .month { background:#fff; border:1px solid var(--line); border-radius:18px; padding:20px 22px; }
+  .month h3 { margin:0 0 10px; color:var(--ink); }
+  .month ul { list-style:none; padding:0; margin:0; }
+  .month li { padding:7px 0; border-top:1px solid var(--line); }
+  .month li:first-child { border-top:0; }
+  .month b { display:inline-block; min-width:56px; color:var(--muted); font-weight:600; }
+  .note { color:var(--muted); font-style:italic; margin-top:18px; }
+  .rhythm .card .when { color:var(--ink); font-weight:600; font-size:.85rem; letter-spacing:.04em; text-transform:uppercase; }
 </style>
 </head>
 <body>
 <header>
   <div class="wrap">
-    <nav><img src="icon.svg" alt=""><strong>Muziktalgia</strong></nav>
-    <div class="hero">
-      <span class="eyebrow">Live every Monday on Zoom</span>
-      <h1>Feel the nostalgia. <em>Feed your curiosity.</em></h1>
-      <p class="lead">Muziktalgia is a premium music education program designed for retirees to help them stay sharp and become music connoisseurs.</p>
-      <p class="lead small">Scientifically designed and artistically refined, with two promises: feel-good nostalgia and well-fed curiosity.</p>
-      <div class="btns">
-        <a class="btn gold" href="mailto:contact@seniorsjunction.com?subject=Muziktalgia%20free%20trial%20class">Join a free Monday class</a>
-        <a class="btn line" href="https://www.youtube.com/results?search_query=Muziktalgia" target="_blank" rel="noopener">Watch free lessons on YouTube</a>
+    <nav class="brand"><img src="images/logo.png" alt="Muziktalgia"><span>A premium community for music lovers 55+</span></nav>
+    <div class="hero hero-grid">
+      <div>
+        <span class="eyebrow">Live on Zoom every Monday and Wednesday</span>
+        <h1>Feel the nostalgia. <em>Feed your curiosity.</em></h1>
+        <p class="lead">Muziktalgia is a premium community for music lovers 55+, where nostalgia meets curiosity, with good company every week.</p>
+        <p class="lead small">Research-informed and artistically refined, with two promises: feel-good nostalgia and well-fed curiosity.</p>
+        <div class="btns">
+          <a class="btn gold" href="https://www.youtube.com/results?search_query=Muziktalgia" target="_blank" rel="noopener">Watch free lessons on YouTube</a>
+        </div>
       </div>
+      <img class="photo" src="images/hero.jpg" alt="A smiling woman on a video call with other music lovers, a record player behind her" onerror="this.remove()">
     </div>
   </div>
 </header>
 
 <main>
   <section>
-    <div class="wrap">
-      <h2>Listen deeper. Learn more. Meet good people.</h2>
-      <p class="intro">Have something to look forward to every week. You get a structured weekly routine where you listen, learn, share and grow.</p>
-      <div class="cards">
-        <div class="card"><div class="ico">🎧</div><h3>Listen</h3><p>To the songs of your life, from your 20s and beyond.</p></div>
-        <div class="card"><div class="ico">📚</div><h3>Learn</h3><p>Two ways: from an expert, and through guided self-study.</p></div>
-        <div class="card"><div class="ico">☕</div><h3>Share</h3><p>With a friendly community that meets every week.</p></div>
-        <div class="card"><div class="ico">🌱</div><h3>Grow</h3><p>And see your progress as you go.</p></div>
+    <div class="wrap split">
+      <div>
+        <h2>Listen deeper. Learn more. Meet good people.</h2>
+        <p class="intro">Have something to look forward to every week: a community where you listen, learn, share and belong.</p>
+        <div class="cards" style="grid-template-columns:1fr 1fr">
+          <div class="card"><div class="ico">🎧</div><h3>Listen</h3><p>To the songs of your life, from your 20s and beyond.</p></div>
+          <div class="card"><div class="ico">📚</div><h3>Learn</h3><p>Live with Dr. Paul, and at your own pace.</p></div>
+          <div class="card"><div class="ico">☕</div><h3>Share</h3><p>With friendly music lovers, twice a week.</p></div>
+          <div class="card"><div class="ico">🤝</div><h3>Belong</h3><p>To a community that knows your name and your favourite songs.</p></div>
+        </div>
+        <span class="pill">No musical instruments or singing experience needed</span>
       </div>
-      <span class="pill">No musical instruments or singing experience needed</span>
-    </div>
-  </section>
-
-  <section class="dark">
-    <div class="wrap">
-      <h2>It's not just a music class. <em>It's your week, filled.</em></h2>
-      <p>Not just a class: a weekly rhythm of listening, learning and connecting.</p>
-      <div class="cards">
-        <div class="card"><div class="when">Before</div><h3>Quiet time with music</h3><p>Music we've picked for you, to enjoy in your own time.</p></div>
-        <div class="card"><div class="when">During</div><h3>Learn and laugh on Mondays</h3><p>With friends, live with Dr. Paul.</p></div>
-        <div class="card"><div class="when">After</div><h3>A Deep Dive</h3><p>Keep growing at your own pace.</p></div>
-      </div>
-      <p style="margin-top:28px; font-size:1.15rem; color:#fff;">Learn <em style="color:var(--gold); font-style:normal">how</em> to listen, not just what to listen to.</p>
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap">
-      <h2>Three parts each week</h2>
-      <table>
-        <thead><tr><th>Part</th><th>What it is</th><th>What happens</th></tr></thead>
-        <tbody>
-          <tr><td>The Monday class</td><td>Live with Dr. Paul</td><td>A music history lesson on the artist of the week, with the stories behind the music, sing-alongs, listening activities and questions answered by name</td></tr>
-          <tr><td>Self-study</td><td>In the app</td><td>Going deeper on that artist: video lessons, playlists with Paul's notes, a quiz</td></tr>
-          <tr><td>Community</td><td>In class, and around it</td><td>Sharing memories and discoveries, the same faces every week, milestones celebrated</td></tr>
-        </tbody>
-      </table>
+      <img class="photo" src="images/listening.jpg" alt="A man smiling with his eyes closed, listening to music on headphones" loading="lazy" onerror="this.remove()">
     </div>
   </section>
 
   <section class="tight">
     <div class="wrap">
-      <h2>What you build: musical connoisseurship</h2>
-      <p class="intro">Connoisseurship has parts you can name and measure. Here's what grows.</p>
+      <h2>Why Muziktalgia</h2>
+      <ul class="why">
+        <li>Loneliness is on the rise, and music is one of the best ways to connect.</li>
+        <li>So we built a community with a purpose around music: a place to keep learning, keep growing and enjoy good company.</li>
+        <li>It also gives you high-quality solitude: time on your own with music that feels rich and meaningful, not empty.</li>
+        <li>The idea was born in 2020. Six years of fine-tuning later, this is Muziktalgia.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="dark rhythm">
+    <div class="wrap">
+      <h2>A community and <em>a lifestyle</em></h2>
+      <p>Build a habit, a purpose and a community around music in retirement.</p>
+      <div class="cards">
+        <div class="card"><div class="when">With an expert guide</div><h3>Monday live lectures</h3><p>The stories behind the music, live with Dr. Paul.</p></div>
+        <div class="card"><div class="when">With others</div><h3>Wednesday live musical activities</h3><p>Sing, play, guess and share, together.</p></div>
+        <div class="card"><div class="when">On your own</div><h3>Recorded lectures and playlists</h3><p>Learn more, at your own pace.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>What your membership includes</h2>
+      <div class="incl">
+        <div class="card"><h3>🎹 Live music appreciation lecture every Monday <span class="meta">1 hour · 11 a.m. Eastern</span></h3><p>Dr. Paul Merkley tells the stories behind the music you love, from legends of song to the great composers. Each lecture comes with its own listening playlist.</p></div>
+        <div class="card"><h3>🎶 Live musical activities every Wednesday <span class="meta">30 minutes · 11 a.m. Eastern</span></h3><p>Every month includes:</p>
+          <div class="acts">
+            <div class="act"><img src="images/singalong.jpg" alt="A couple singing along to a song on a laptop" loading="lazy" onerror="this.parentNode.classList.add('noimg')"><div><strong>Sing-along</strong><span>Sing the month's favourite songs together, with lyrics on screen.</span></div></div>
+            <div class="act"><img src="images/piano.jpg" alt="A pianist's hands on the keys of a grand piano" loading="lazy" onerror="this.parentNode.classList.add('noimg')"><div><strong>Paul at the piano</strong><span>Dr. Paul plays live, just for you.</span></div></div>
+            <div class="act"><img src="images/trivia.jpg" alt="A couple laughing, one raising a hand to answer a music quiz on a laptop" loading="lazy" onerror="this.parentNode.classList.add('noimg')"><div><strong>Music trivia</strong><span>A fun quiz on what we've heard and learned.</span></div></div>
+            <div class="act"><img src="images/stories.jpg" alt="A woman holding a vinyl record sleeve, sharing a story on a video call" loading="lazy" onerror="this.parentNode.classList.add('noimg')"><div><strong>Song requests and stories</strong><span>Ask for your favourite songs and share the memories behind them.</span></div></div>
+          </div>
+        </div>
+        <div class="card"><h3>🎧 2 new recorded lectures every month</h3><p>Short videos by Dr. Paul to learn more about an artist or style of music, with a playlist, a quiz and a reflection. Watch whenever you like.</p></div>
+        <div class="card"><h3>🤝 A community of music lovers 55+</h3><p>Familiar faces, shared memories and new discoveries.</p></div>
+      </div>
+      <p class="note">All live events are on Zoom.</p>
+
+      <h2 style="margin-top:48px">Winter 2027 lectures</h2>
+      <div class="months">
+        <div class="month"><h3>January</h3><ul>
+          <li><b>Jan 4</b> Elvis Presley</li><li><b>Jan 11</b> Vivaldi's <i>Winter</i></li><li><b>Jan 18</b> Mozart</li><li><b>Jan 25</b> Winter Classics</li></ul></div>
+        <div class="month"><h3>February</h3><ul>
+          <li><b>Feb 1</b> Frank Sinatra Love Songs</li><li><b>Feb 8</b> <i>The Sound of Music</i></li><li><b>Feb 15</b> Strauss Waltzes and Ballroom</li><li><b>Feb 22</b> Broadway Classics</li></ul></div>
+        <div class="month"><h3>March</h3><ul>
+          <li><b>Mar 1</b> Ella Fitzgerald and Louis Armstrong</li><li><b>Mar 8</b> The Grammys: Music's Greatest Moments</li><li><b>Mar 15</b> Irish Songs</li><li><b>Mar 22</b> Easter Classics: Bach and Handel</li><li><b>Mar 29</b> Easter Parade and Spring Songs</li></ul></div>
+      </div>
+      <p class="note">Your full timetable, including the Wednesday activities and your recorded lectures, is shared once you join.</p>
+    </div>
+  </section>
+
+  <section class="tight">
+    <div class="wrap">
+      <h2>What grows when you stay curious</h2>
+      <p class="intro">Musical connoisseurship has parts you can name. Here's what grows.</p>
       <table>
         <thead><tr><th>What grows</th><th>In plain words</th><th>How you'd see it</th></tr></thead>
         <tbody>
@@ -143,12 +205,6 @@
           <tr><td>Confidence</td><td>What you can talk about</td><td>Discussing music with friends, getting more from concerts</td></tr>
         </tbody>
       </table>
-      <div class="levels">
-        <span class="lv">Curious Listener</span><span class="arrow">→</span>
-        <span class="lv">Keen Listener</span><span class="arrow">→</span>
-        <span class="lv">Music Connoisseur</span>
-      </div>
-      <p class="intro" style="margin-top:14px">Your path through three levels, with progress reports that measure all five.</p>
     </div>
   </section>
 
@@ -156,37 +212,17 @@
     <div class="wrap">
       <h2>Keep your mind active, one song at a time</h2>
       <ul class="why">
-        <li>Music engages your memory, emotions and attention. Muziktalgia turns that into a weekly habit.</li>
-        <li>Brain-health experts recommend enjoying new and familiar music with others. That's every Monday at Muziktalgia.</li>
-        <li>Feel the nostalgia. Feed your curiosity. Keep your mind active, one song at a time.</li>
+        <li>Music engages your memory, emotions and attention. Muziktalgia turns that into something to look forward to: new and familiar music, enjoyed with others, every week.</li>
+        <li>Feel the nostalgia. Feed your curiosity.</li>
       </ul>
-      <div class="btns">
-        <a class="btn gold" href="mailto:contact@seniorsjunction.com?subject=Muziktalgia%20free%20trial%20class">👉 Make Mondays something to look forward to. Join us live.</a>
-      </div>
+      <p style="margin-top:24px; font-size:1.15rem; font-weight:600">👉 Make every week something to look forward to.</p>
     </div>
   </section>
 
-  <section class="tight">
-    <div class="wrap">
-      <div class="notice">
-        <h2>Already a member?</h2>
-        <p>We're moving Muziktalgia to a brand-new home. Your Monday classes carry on as usual. If you need your Zoom link or have a question about your pass, write to us and we'll reply quickly.</p>
-        <a class="btn gold" href="mailto:contact@seniorsjunction.com?subject=Muziktalgia%20member%20question">Email contact@seniorsjunction.com</a>
-      </div>
-    </div>
-  </section>
-
-  <section class="tight">
-    <div class="wrap">
-      <h2>One family</h2>
-      <p class="intro">Muziktalgia brings together the music programmes you may know us by.</p>
-      <div class="family"><span>Muziktalgia</span><span>Seniors Junction</span><span>Music and Memory Junction</span></div>
-    </div>
-  </section>
 </main>
 
 <footer>
-  <div class="wrap">© 2026 Muziktalgia · <a href="mailto:contact@seniorsjunction.com">contact@seniorsjunction.com</a></div>
+  <div class="wrap foot">© 2026 Muziktalgia · Email us: contact [at] seniorsjunction [dot] com · <a href="#">Terms and conditions</a> · <a href="#">Privacy policy</a></div>
 </footer>
 </body>
 </html>
