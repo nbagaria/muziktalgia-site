@@ -104,11 +104,30 @@
   #snow { position:fixed; inset:0; width:100%; height:100%; pointer-events:none; z-index:50; }
   .flake { color:#7FB3D5; }
   @media (prefers-reduced-motion:reduce) { #snow { display:none; } }
+
+  .offer { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:18px; margin-top:24px; }
+  .offer .card { display:flex; flex-direction:column; gap:8px; }
+  .offer .card.best { border:2px solid var(--gold); }
+  .price { font-size:2.4rem; font-weight:800; line-height:1; }
+  .price small { font-size:1rem; font-weight:500; color:var(--muted); }
+  .tag { align-self:flex-start; background:var(--gold); color:var(--ink); font-weight:700; font-size:.8rem; border-radius:99px; padding:3px 12px; }
+  .offer ul { margin:4px 0 12px; padding-left:20px; color:var(--muted); }
+  .offer .btn { text-align:center; margin-top:auto; }
+  .fineprint { color:var(--muted); font-size:.92rem; }
+  .faq details { border:1px solid var(--line); border-radius:14px; padding:14px 18px; margin-top:10px; }
+  .faq summary { font-weight:600; cursor:pointer; }
+  .faq p { color:var(--muted); margin:10px 0 0; }
+  .legal { max-width:760px; }
+  .legal h2 { font-size:1.3rem; margin-top:32px; }
+  .legal p, .legal li { color:#333; }
+  .salebar { display:block; background:#FFF4E0; color:var(--ink); text-align:center; padding:10px 16px; font-weight:600; text-decoration:none; border-bottom:1px solid #F3DDB5; }
+  .salebar u { text-underline-offset:3px; }
 </style>
 </head>
 <body>
 <div class="holiday"><span>❄</span> Happy holidays from all of us at Muziktalgia! <span>❄</span></div>
 <div class="garland" aria-hidden="true"></div>
+<a class="salebar" href="/winter-pass/">🎁 Holiday offer: the Winter Season Pass, January to March, $240. <u>See details</u> →</a>
 <header>
   <div class="wrap">
     <nav class="brand"><img src="images/logo.png" alt="Muziktalgia"><span>A premium community for music lovers 55+</span></nav>
@@ -119,7 +138,8 @@
         <p class="lead">Muziktalgia is a premium community for music lovers 55+, where nostalgia meets curiosity, with good company every week.</p>
         <p class="lead small">Research-informed and artistically refined, with two promises: feel-good nostalgia and well-fed curiosity.</p>
         <div class="btns">
-          <a class="btn gold" href="https://www.youtube.com/results?search_query=Muziktalgia" target="_blank" rel="noopener">Watch free lessons on YouTube</a>
+          <a class="btn gold" href="/winter-pass/">See the Winter Pass</a>
+          <a class="btn line" href="https://www.youtube.com/results?search_query=Muziktalgia" target="_blank" rel="noopener">Watch free lessons on YouTube</a>
           <a class="btn line" href="https://chat.whatsapp.com/J3sO03sFNi46HQ9M4oiR6m" target="_blank" rel="noopener">Join our free WhatsApp community</a>
         </div>
       </div>
@@ -226,6 +246,7 @@
         <li>Feel the nostalgia. Feed your curiosity.</li>
       </ul>
       <p style="margin-top:24px; font-size:1.15rem; font-weight:600">👉 Make every week something to look forward to.</p>
+      <div class="btns"><a class="btn gold" href="/winter-pass/">See the Winter Pass</a></div>
     </div>
   </section>
 
@@ -242,7 +263,7 @@
 </main>
 
 <footer>
-  <div class="wrap foot">© 2026 Muziktalgia · Email us: contact [at] seniorsjunction [dot] com · <a href="#">Terms and conditions</a> · <a href="#">Privacy policy</a></div>
+  <div class="wrap foot">© 2026 Muziktalgia, a Healthy Skills Inc. company · Email us: contact [at] seniorsjunction [dot] com · <a href="/terms/">Terms and conditions</a> · <a href="/privacy/">Privacy policy</a></div>
 </footer>
 <canvas id="snow" aria-hidden="true"></canvas>
 <script>
